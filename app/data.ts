@@ -1,0 +1,15 @@
+export const business = {
+  name: "OBSESSION FITNESS",
+  shortName: "Obsession Fitness",
+  tagline: "Obsessed with results.",
+  city: "PECHS",
+  cityLong: "Block 6, PECHS, Karachi",
+  address: "Plot 58 Z3, Block 6 P.E.C.H.S., Karachi, Pakistan",
+  phone: "0300 2369518",
+  phoneIntl: "923002369518",
+  rating: 5,
+  reviewCount: 41,
+  placeId: "ChIJOxQRBQA9sz4RMC7NenE3b7Y",
+  hoursSummary: "Open daily",
+  googleMapsQuery: "OBSESSION FITNESS PECHS Karachi",
+};
